@@ -9,7 +9,7 @@
 [![Vite](https://img.shields.io/badge/Vite-FF2C-FF2C)](https://vitejs.dev/)
 
 ## Project Overview
-This project is a simple **E-commerce landing page** designed to showcase products and attract customers.  
+This project is a simple **E-commerce landing page** designed to showcase products.  
 The landing page is responsive and built with modern web technologies.
 
 ## Features
